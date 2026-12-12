@@ -19,7 +19,7 @@
         "express": "^5.2.1",
         "express-ejs-layouts": "^2.5.1",
         "fuse.js": "^7.1.0",
-        "mongodb": "^6.18.0",
+        "mongodb": "^7.9.0",
         "passport": "^0.5.3",
         "passport-google-oauth20": "^2.0.0",
         "passport-local": "^1.0.0",
